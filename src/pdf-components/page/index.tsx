@@ -23,6 +23,8 @@ function Page({
         justifyContent,
         backgroundColor: "#ffffff",
         fontFamily,
+        paddingTop: 24,
+        paddingBottom: 34,
         paddingLeft: 40,
         paddingRight: 40,
       }}

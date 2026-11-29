@@ -11,7 +11,33 @@ import { body, small } from "../typography";
 
 const stackPattern = /^stack:\s*/i;
 
+const createCompanyLink = (link: string, { company, description }: CVExperience["details"], colours: Colours): RevivableComponent[] => [
+  createSpacer(3),
+  {
+    type: "block",
+    props: { flexDirection: "row", flexWrap: "nowrap" },
+    children: [
+      {
+        type: "text",
+        props: { text: "", color: colours.text, ...body, flexShrink: 1 },
+        children: [
+          {
+            type: "link",
+            props: { src: link, color: colours.link },
+            children: [
+              { type: "fragment", props: { node: `${company}` } }
+            ]
+          },
+          { type: "text", props: { text: ` (${getLinkHost(link, true)})`, color: colours.muted, ...small } },
+          { type: "text", props: { text: ` ${description}`, color: colours.text, ...body } }
+        ]
+      }
+    ]
+  }
+];
+
 const createExperienceBlock = (experience: CVExperience, colours: Colours, isLast: boolean = false, isFirst: boolean = false) => {
+  const { link, description } = experience.details;
   const responsibilities = experience.responsibilities.filter(({ text }) => !stackPattern.test(text));
   const stack = experience.responsibilities
     .filter(({ text }) => stackPattern.test(text))
@@ -21,46 +47,17 @@ const createExperienceBlock = (experience: CVExperience, colours: Colours, isLas
   return createRailBlock(
     colours.highlight,
     [
-      ...createEntryHeader(experience.title, formatPeriod(experience.from, experience.to), colours, experience.role),
-      ...(experience.details.link ? [
-        createSpacer(3),
-        {
-          type: "block",
-          props: { flexDirection: "row", flexWrap: "nowrap" },
-          children: [
-            {
-              type: "text",
-              props: { text: "", color: colours.text, ...body, flexShrink: 1 },
-              children: [
-                {
-                  type: "link",
-                  props: { src: experience.details.link, color: colours.link },
-                  children: [
-                    { type: "fragment", props: { node: `${experience.details.company}` } }
-                  ]
-                },
-                ...(experience.details.link ? [
-                  { type: "text", props: { text: ` (${getLinkHost(experience.details.link, true)})`, color: colours.muted, ...small } },
-                ] satisfies RevivableComponent[] : []),
-                { type: "text", props: { text: experience.details.description, color: colours.text, ...body } }
-              ]
-            }
-          ]
-        }
-      ] satisfies RevivableComponent[] : []),
+      // without a link the description sits next to the role, so readers still learn what the company does
+      ...createEntryHeader(experience.title, formatPeriod(experience.from, experience.to), colours, experience.role, link ? undefined : description),
+      ...(link ? createCompanyLink(link, experience.details, colours) : []),
       ...(stack.length > 0 ? [
-        createSpacer(2),
-        { type: "text", props: { text: stack.join("\u00a0· "), color: colours.muted, ...small } },
+        createSpacer(1),
+        { type: "text", props: { text: stack.join(" · "), color: colours.muted, ...small } },
       ] satisfies RevivableComponent[] : []),
-      ...(responsibilities.length > 0 ? [
-        createSpacer(3),
-        ...createResponsibilities(responsibilities, colours),
-      ] satisfies RevivableComponent[] : []),
-      ...(experience.achievements.length > 0 ? [
-        createSpacer(3),
-        ...createAchievements(experience.achievements, colours),
-      ] satisfies RevivableComponent[] : []),
-      createSpacer(20, 10)
+      createSpacer(2),
+      // results first
+      ...createAchievements(experience.achievements, colours),
+      ...createResponsibilities(responsibilities, colours),
     ],
     isLast,
     undefined,

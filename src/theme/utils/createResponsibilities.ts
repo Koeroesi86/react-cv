@@ -5,7 +5,6 @@ import { body, small } from "../typography";
 import { getLinkHost, isHostVisible } from "./getLinkHost";
 
 const createResponsibilities = (responsibilities: CVResponsibility[], colours: Colours): RevivableComponent[] => [
-  { type: "text", props: { text: "Responsibilities", color: colours.text, weight: 600, ...body } },
   ...responsibilities.map((responsibility) => createBulletpoint(
     { type: "icon-arrow-right", props: { width: 8, height: 8, color: colours.text } },
     [

@@ -35,12 +35,14 @@ export interface BlockComponentProps {
   alignItems?: ai;
   flexWrap?: fw;
   overflow?: "hidden";
+  /** `false` keeps the block on one page. */
+  wrap?: boolean;
   children?: React.ReactElement | React.ReactElement[];
 }
 
-function Block({ children, id, flexShrink = 0, ...props }: BlockComponentProps) {
+function Block({ children, id, wrap = true, flexShrink = 0, ...props }: BlockComponentProps) {
   return (
-    <View id={id} style={{ ...props, flexShrink: resolveFlexShrink(flexShrink) }}>
+    <View id={id} wrap={wrap} style={{ ...props, flexShrink: resolveFlexShrink(flexShrink) }}>
       {children}
     </View>
   );
@@ -64,6 +66,7 @@ Block.propTypes = {
   justifyContent: PropTypes.oneOf(justifyContent),
   alignItems: PropTypes.oneOf(alignItems),
   overflow: PropTypes.oneOf(overflow),
+  wrap: PropTypes.bool,
   children: PropTypes.oneOfType([PropTypes.element, PropTypes.arrayOf(PropTypes.element)]),
 };
 

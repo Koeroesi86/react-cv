@@ -19,6 +19,7 @@ import {
   IconStar,
   Link,
   Page,
+  PageNumber,
   Rail,
   Text
 } from "@pdf-components";
@@ -27,6 +28,7 @@ const components: ComponentRegistry = {
   "rail": Rail,
   "document": Document,
   "page": Page,
+  "page-number": PageNumber,
   "block": Block,
   "text": Text,
   "link": Link,

@@ -1,15 +1,16 @@
 import { CV, RevivableComponent } from "@app-types";
 import { Colours } from "../types";
-import createBlockTitle from "../elements/createBlockTitle";
+import createSection from "../elements/create-section";
 import createBulletpoint from "../elements/createBulletpoint";
 import createSpacer from "../elements/createSpacer";
 import { body, small } from "../typography";
 import { getLinkHost, isHostVisible } from "./getLinkHost";
 
-const createFavorites = (cv: CV, colours: Colours): RevivableComponent[] => [
-  ...createBlockTitle("Projects", colours, "icon-star"),
-  createSpacer(10),
-  ...cv.favorites.map((favorite) => createBulletpoint(
+const createFavorites = (cv: CV, colours: Colours): RevivableComponent[] => createSection(
+  "Projects",
+  colours,
+  "icon-star",
+  cv.favorites.map((favorite) => createBulletpoint(
     { type: "icon-arrow-right", props: { width: 8, height: 8, color: colours.text } },
     [
       {
@@ -27,9 +28,9 @@ const createFavorites = (cv: CV, colours: Colours): RevivableComponent[] => [
             : [{ type: "text", props: { text: ` ·\u00a0${getLinkHost(favorite.url)}`, color: colours.muted, ...small } }] satisfies RevivableComponent[]),
         ],
       },
-      createSpacer(3),
+      createSpacer(2),
     ],
   )),
-];
+);
 
 export default createFavorites;
