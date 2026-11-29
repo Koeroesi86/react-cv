@@ -10,13 +10,6 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             "children": [
               {
                 "props": {
-                  "flexShrink": 1,
-                  "height": 20,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
                   "color": "#333333",
                   "lineHeight": 1.2,
                   "size": 26,
@@ -80,8 +73,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                           {
                             "props": {
                               "color": "#1f7a8c",
-                              "lineHeight": 1.35,
-                              "size": 10.5,
+                              "lineHeight": 1.3,
+                              "size": 10,
                               "text": "github.com/Koeroesi86",
                             },
                             "type": "text",
@@ -110,8 +103,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "color": "#666666",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
+                      "lineHeight": 1.3,
+                      "size": 10,
                       "text": "·",
                     },
                     "type": "text",
@@ -152,8 +145,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                           {
                             "props": {
                               "color": "#1f7a8c",
-                              "lineHeight": 1.35,
-                              "size": 10.5,
+                              "lineHeight": 1.3,
+                              "size": 10,
                               "text": "chris.koro.si",
                             },
                             "type": "text",
@@ -185,13 +178,14 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             "type": "block",
           },
           {
-            "props": {
-              "flexGrow": 1,
-            },
-            "type": "block",
-          },
-          {
             "children": [
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 12,
+                },
+                "type": "block",
+              },
               {
                 "children": [
                   {
@@ -268,55 +262,36 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
               },
               {
                 "props": {
-                  "height": 10,
+                  "flexShrink": 1,
+                  "height": 3,
                 },
                 "type": "block",
               },
               {
-                "children": [
-                  {
-                    "props": {
-                      "width": 20,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "children": [
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "My desire is to always improve myself and attain new skills, to keep up with the latest technologies.",
-                        },
-                        "type": "text",
-                      },
-                    ],
-                    "props": {
-                      "flexGrow": 1,
-                    },
-                    "type": "block",
-                  },
-                ],
                 "props": {
-                  "flexDirection": "row",
+                  "color": "#333333",
+                  "lineHeight": 1.3,
+                  "size": 10,
+                  "text": "My desire is to always improve myself and attain new skills, to keep up with the latest technologies.",
                 },
-                "type": "block",
+                "type": "text",
               },
             ],
             "props": {
               "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexGrow": 1,
+              "wrap": false,
             },
             "type": "block",
           },
           {
             "children": [
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 12,
+                },
+                "type": "block",
+              },
               {
                 "children": [
                   {
@@ -394,7 +369,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
               {
                 "props": {
                   "flexShrink": 1,
-                  "height": 10,
+                  "height": 3,
                 },
                 "type": "block",
               },
@@ -431,102 +406,36 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "children": [
                       {
+                        "children": [
+                          {
+                            "props": {
+                              "color": "#333333",
+                              "lineHeight": 1.3,
+                              "size": 10,
+                              "text": "Main skills (3 or more years each): ",
+                              "weight": 600,
+                            },
+                            "type": "text",
+                          },
+                          {
+                            "props": {
+                              "node": "IntelliJ · SQL · XHTML1.0-HTML5 · CSS2-3 · SCSS · JavaScript · AngularJS · jQuery · Photoshop · Illustrator · Linux · Windows · MacOS · Symfony · Laravel · Wordpress · Apache · PHP · Git · ECMA Script · NodeJS · ReactJS · AWS (ex. EC2, ECR, ECS, RDS, IAM, S3) · Rest APIs · Docker",
+                            },
+                            "type": "fragment",
+                          },
+                        ],
                         "props": {
                           "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Main skills (3 or more years each)",
-                          "weight": 600,
-                        },
-                        "type": "text",
-                      },
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "IntelliJ · SQL · XHTML1.0-HTML5 · CSS2-3 · SCSS · JavaScript · AngularJS · jQuery · Photoshop · Illustrator · Linux · Windows · MacOS · Symfony · Laravel · Wordpress · Apache · PHP · Git · ECMA Script · NodeJS · ReactJS · AWS (ex. EC2, ECR, ECS, RDS, IAM, S3) · Rest APIs · Docker",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "",
                         },
                         "type": "text",
                       },
                       {
                         "props": {
                           "flexShrink": 1,
-                          "height": 6,
-                        },
-                        "type": "block",
-                      },
-                    ],
-                    "props": {
-                      "flexBasis": 0,
-                      "flexGrow": 1,
-                      "flexWrap": "nowrap",
-                    },
-                    "type": "block",
-                  },
-                ],
-                "props": {
-                  "flexDirection": "row",
-                  "flexWrap": "nowrap",
-                  "paddingLeft": 16,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "children": [
-                      {
-                        "props": {
                           "height": 2,
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "height": 8,
-                          "width": 8,
-                        },
-                        "type": "icon-arrow-right",
-                      },
-                    ],
-                    "props": {
-                      "alignItems": "center",
-                      "flexWrap": "nowrap",
-                      "justifyContent": "flex-start",
-                      "left": 0,
-                      "position": "absolute",
-                      "top": 0,
-                      "width": 16,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "children": [
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Also focused on (2 or more years each)",
-                          "weight": 600,
-                        },
-                        "type": "text",
-                      },
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "ElasticSearch · Typescript · Nginx · APIs (ex. Facebook, Twitter, Google) · InDesign · OAuth · WebSockets · Sublime · VisualStudio · Jenkins · Serverless",
-                        },
-                        "type": "text",
-                      },
-                      {
-                        "props": {
-                          "flexShrink": 1,
-                          "height": 6,
                         },
                         "type": "block",
                       },
@@ -549,17 +458,101 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             ],
             "props": {
               "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexGrow": 1,
+              "wrap": false,
             },
             "type": "block",
           },
           {
             "children": [
+              {
+                "children": [
+                  {
+                    "props": {
+                      "height": 2,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "color": "#333333",
+                      "height": 8,
+                      "width": 8,
+                    },
+                    "type": "icon-arrow-right",
+                  },
+                ],
+                "props": {
+                  "alignItems": "center",
+                  "flexWrap": "nowrap",
+                  "justifyContent": "flex-start",
+                  "left": 0,
+                  "position": "absolute",
+                  "top": 0,
+                  "width": 16,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "Also focused on (2 or more years each): ",
+                          "weight": 600,
+                        },
+                        "type": "text",
+                      },
+                      {
+                        "props": {
+                          "node": "ElasticSearch · Typescript · Nginx · APIs (ex. Facebook, Twitter, Google) · InDesign · OAuth · WebSockets · Sublime · VisualStudio · Jenkins · Serverless",
+                        },
+                        "type": "fragment",
+                      },
+                    ],
+                    "props": {
+                      "color": "#333333",
+                      "lineHeight": 1.3,
+                      "size": 10,
+                      "text": "",
+                    },
+                    "type": "text",
+                  },
+                  {
+                    "props": {
+                      "flexShrink": 1,
+                      "height": 2,
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "flexBasis": 0,
+                  "flexGrow": 1,
+                  "flexWrap": "nowrap",
+                },
+                "type": "block",
+              },
+            ],
+            "props": {
+              "flexDirection": "row",
+              "flexWrap": "nowrap",
+              "paddingLeft": 16,
+            },
+            "type": "block",
+          },
+          {
+            "children": [
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 12,
+                },
+                "type": "block",
+              },
               {
                 "children": [
                   {
@@ -635,16 +628,23 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                 "type": "block",
               },
               {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 3,
+                },
+                "type": "block",
+              },
+              {
                 "children": [
                   {
                     "props": {
                       "color": "#6ab9c8",
-                      "endSize": "grow",
+                      "endSize": 0,
                       "iconSize": 10,
                       "orientation": "column",
                       "size": 20,
                       "startColor": "transparent",
-                      "startSize": 15,
+                      "startSize": 4,
                     },
                     "type": "rail",
                   },
@@ -660,7 +660,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                       {
                         "props": {
                           "flexShrink": 1,
-                          "height": 10,
+                          "height": 4,
                         },
                         "type": "block",
                       },
@@ -673,8 +673,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                                   {
                                     "props": {
                                       "color": "#666666",
-                                      "lineHeight": 1.35,
-                                      "size": 10.5,
+                                      "lineHeight": 1.3,
+                                      "size": 10,
                                       "text": " · Budapest, HU",
                                     },
                                     "type": "text",
@@ -682,8 +682,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                                 ],
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": "Codra Kft.",
                                   "weight": 600,
                                 },
@@ -706,8 +706,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                           {
                             "props": {
                               "color": "#666666",
-                              "lineHeight": 1.35,
-                              "size": 10.5,
+                              "lineHeight": 1.3,
+                              "size": 10,
                               "text": "Aug 2009 – Dec 2011",
                             },
                             "type": "text",
@@ -720,10 +720,11 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                         "type": "block",
                       },
                       {
+                        "children": [],
                         "props": {
                           "color": "#1f7a8c",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
+                          "lineHeight": 1.3,
+                          "size": 10,
                           "text": "Webdesign, and Development",
                           "weight": 600,
                         },
@@ -758,8 +759,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                               {
                                 "props": {
                                   "color": "#666666",
-                                  "lineHeight": 1.35,
-                                  "size": 9.5,
+                                  "lineHeight": 1.3,
+                                  "size": 9,
                                   "text": " (web.archive.org/web/20110227030706/https://codra.hu/webaruhaz)",
                                 },
                                 "type": "text",
@@ -767,9 +768,9 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                               {
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
-                                  "text": "was a distributor company for over 50 manufacturer (12 of them exclusively). For some time I’ve been a product manager too.",
+                                  "lineHeight": 1.3,
+                                  "size": 10,
+                                  "text": " was a distributor company for over 50 manufacturer (12 of them exclusively). For some time I’ve been a product manager too.",
                                 },
                                 "type": "text",
                               },
@@ -777,8 +778,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                             "props": {
                               "color": "#333333",
                               "flexShrink": 1,
-                              "lineHeight": 1.35,
-                              "size": 10.5,
+                              "lineHeight": 1.3,
+                              "size": 10,
                               "text": "",
                             },
                             "type": "text",
@@ -793,19 +794,66 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                       {
                         "props": {
                           "flexShrink": 1,
-                          "height": 3,
+                          "height": 2,
                         },
                         "type": "block",
                       },
                       {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "props": {
+                                  "height": 2,
+                                },
+                                "type": "block",
+                              },
+                              {
+                                "props": {
+                                  "color": "#333333",
+                                  "height": 8,
+                                  "width": 8,
+                                },
+                                "type": "icon-arrow-right",
+                              },
+                            ],
+                            "props": {
+                              "alignItems": "center",
+                              "flexWrap": "nowrap",
+                              "justifyContent": "flex-start",
+                              "left": 0,
+                              "position": "absolute",
+                              "top": 0,
+                              "width": 16,
+                            },
+                            "type": "block",
+                          },
+                          {
+                            "children": [
+                              {
+                                "props": {
+                                  "color": "#333333",
+                                  "lineHeight": 1.3,
+                                  "size": 10,
+                                  "text": "Making the whole company’s brand (web, and printed)",
+                                },
+                                "type": "text",
+                              },
+                            ],
+                            "props": {
+                              "flexBasis": 0,
+                              "flexGrow": 1,
+                              "flexWrap": "nowrap",
+                            },
+                            "type": "block",
+                          },
+                        ],
                         "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Responsibilities",
-                          "weight": 600,
+                          "flexDirection": "row",
+                          "flexWrap": "nowrap",
+                          "paddingLeft": 16,
                         },
-                        "type": "text",
+                        "type": "block",
                       },
                       {
                         "children": [
@@ -850,8 +898,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                                 ],
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": "",
                                 },
                                 "type": "text",
@@ -915,8 +963,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                                 ],
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": "",
                                 },
                                 "type": "text",
@@ -980,8 +1028,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                                 ],
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": "",
                                 },
                                 "type": "text",
@@ -1005,88 +1053,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                       {
                         "props": {
                           "flexShrink": 1,
-                          "height": 3,
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Achievements",
-                          "weight": 600,
-                        },
-                        "type": "text",
-                      },
-                      {
-                        "children": [
-                          {
-                            "children": [
-                              {
-                                "props": {
-                                  "height": 2,
-                                },
-                                "type": "block",
-                              },
-                              {
-                                "props": {
-                                  "color": "#333333",
-                                  "height": 8,
-                                  "width": 8,
-                                },
-                                "type": "icon-arrow-right",
-                              },
-                            ],
-                            "props": {
-                              "alignItems": "center",
-                              "flexWrap": "nowrap",
-                              "justifyContent": "flex-start",
-                              "left": 0,
-                              "position": "absolute",
-                              "top": 0,
-                              "width": 16,
-                            },
-                            "type": "block",
-                          },
-                          {
-                            "children": [
-                              {
-                                "props": {
-                                  "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
-                                  "text": "Making the whole company’s brand (web, and printed)",
-                                },
-                                "type": "text",
-                              },
-                            ],
-                            "props": {
-                              "flexBasis": 0,
-                              "flexGrow": 1,
-                              "flexWrap": "nowrap",
-                            },
-                            "type": "block",
-                          },
-                        ],
-                        "props": {
-                          "flexDirection": "row",
-                          "flexWrap": "nowrap",
-                          "paddingLeft": 16,
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "flexShrink": 10,
-                          "height": 20,
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "flexShrink": 1,
-                          "height": 10,
+                          "height": 4,
                         },
                         "type": "block",
                       },
@@ -1101,30 +1068,18 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                 ],
                 "props": {
                   "flexDirection": "row",
-                  "flexGrow": 1,
                   "flexWrap": "nowrap",
                   "height": undefined,
                   "paddingLeft": 10,
                   "paddingRight": 10,
+                  "wrap": false,
                 },
                 "type": "block",
               },
             ],
             "props": {
               "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "height": 10,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 6,
+              "wrap": false,
             },
             "type": "block",
           },
@@ -1132,206 +1087,110 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             "children": [
               {
                 "props": {
-                  "color": "#666666",
-                  "lineHeight": 1.35,
-                  "size": 9.5,
-                  "text": "Page 1 of 2",
+                  "flexShrink": 1,
+                  "height": 12,
                 },
-                "type": "text",
+                "type": "block",
               },
-            ],
-            "props": {
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-              "justifyContent": "flex-end",
-              "paddingRight": 10,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 8,
-            },
-            "type": "block",
-          },
-        ],
-        "props": {
-          "fontFamily": "Open-Sans",
-          "size": "A4",
-        },
-        "type": "page",
-      },
-      {
-        "children": [
-          {
-            "props": {
-              "height": 40,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
               {
                 "children": [
                   {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#6ab9c8",
+                          "height": 12,
+                          "width": 12,
+                        },
+                        "type": "icon-graduation",
+                      },
+                    ],
                     "props": {
-                      "color": "#6ab9c8",
-                      "height": 12,
-                      "width": 12,
+                      "position": "relative",
+                      "top": -3,
                     },
-                    "type": "icon-graduation",
+                    "type": "block",
                   },
-                ],
-                "props": {
-                  "position": "relative",
-                  "top": -3,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 6,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
                   {
                     "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.2,
-                      "size": 14,
-                      "text": "Education",
-                      "weight": 600,
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "position": "relative",
-                  "top": -1.54,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 8,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "backgroundColor": "#6ab9c8",
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "height": 1,
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "alignItems": "center",
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 4,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "props": {
-                  "color": "#6ab9c8",
-                  "endSize": "grow",
-                  "iconSize": 10,
-                  "orientation": "column",
-                  "size": 20,
-                  "startColor": "transparent",
-                  "startSize": 15,
-                },
-                "type": "rail",
-              },
-              {
-                "props": {
-                  "flexGrow": 0,
-                  "width": 10,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "flexShrink": 1,
-                      "height": 10,
+                      "width": 6,
                     },
                     "type": "block",
                   },
                   {
                     "children": [
                       {
-                        "children": [
-                          {
-                            "children": [
-                              {
-                                "props": {
-                                  "color": "#666666",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
-                                  "text": " · Budapest, HU",
-                                },
-                                "type": "text",
-                              },
-                            ],
-                            "props": {
-                              "color": "#333333",
-                              "lineHeight": 1.35,
-                              "size": 10.5,
-                              "text": "Kalmár László IT secondary School",
-                              "weight": 600,
-                            },
-                            "type": "text",
-                          },
-                        ],
                         "props": {
-                          "flexBasis": 0,
-                          "flexGrow": 1,
-                          "flexWrap": "nowrap",
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "width": 8,
-                        },
-                        "type": "block",
-                      },
-                      {
-                        "props": {
-                          "color": "#666666",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "2007",
+                          "color": "#333333",
+                          "lineHeight": 1.2,
+                          "size": 14,
+                          "text": "Education",
+                          "weight": 600,
                         },
                         "type": "text",
                       },
                     ],
                     "props": {
-                      "flexDirection": "row",
-                      "flexWrap": "nowrap",
+                      "position": "relative",
+                      "top": -1.54,
                     },
                     "type": "block",
                   },
                   {
                     "props": {
-                      "height": 3,
+                      "width": 8,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "backgroundColor": "#6ab9c8",
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "height": 1,
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 4,
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 3,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "props": {
+                      "color": "#6ab9c8",
+                      "endSize": "grow",
+                      "iconSize": 10,
+                      "orientation": "column",
+                      "size": 20,
+                      "startColor": "transparent",
+                      "startSize": 4,
+                    },
+                    "type": "rail",
+                  },
+                  {
+                    "props": {
+                      "flexGrow": 0,
+                      "width": 10,
                     },
                     "type": "block",
                   },
@@ -1339,52 +1198,33 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                     "children": [
                       {
                         "props": {
-                          "color": "#1f7a8c",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Matura",
-                          "weight": 600,
+                          "flexShrink": 1,
+                          "height": 4,
                         },
-                        "type": "text",
+                        "type": "block",
                       },
                       {
                         "children": [
                           {
                             "children": [
                               {
-                                "props": {
-                                  "height": 2,
-                                },
-                                "type": "block",
-                              },
-                              {
-                                "props": {
-                                  "color": "#333333",
-                                  "height": 8,
-                                  "width": 8,
-                                },
-                                "type": "icon-arrow-right",
-                              },
-                            ],
-                            "props": {
-                              "alignItems": "center",
-                              "flexWrap": "nowrap",
-                              "justifyContent": "flex-start",
-                              "left": 0,
-                              "position": "absolute",
-                              "top": 0,
-                              "width": 16,
-                            },
-                            "type": "block",
-                          },
-                          {
-                            "children": [
-                              {
+                                "children": [
+                                  {
+                                    "props": {
+                                      "color": "#666666",
+                                      "lineHeight": 1.3,
+                                      "size": 10,
+                                      "text": " · Budapest, HU",
+                                    },
+                                    "type": "text",
+                                  },
+                                ],
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
-                                  "text": "Professional programmer degree",
+                                  "lineHeight": 1.3,
+                                  "size": 10,
+                                  "text": "Kalmár László IT secondary School",
+                                  "weight": 600,
                                 },
                                 "type": "text",
                               },
@@ -1396,41 +1236,80 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                             },
                             "type": "block",
                           },
+                          {
+                            "props": {
+                              "width": 8,
+                            },
+                            "type": "block",
+                          },
+                          {
+                            "props": {
+                              "color": "#666666",
+                              "lineHeight": 1.3,
+                              "size": 10,
+                              "text": "2007",
+                            },
+                            "type": "text",
+                          },
                         ],
                         "props": {
                           "flexDirection": "row",
                           "flexWrap": "nowrap",
-                          "paddingLeft": 16,
+                        },
+                        "type": "block",
+                      },
+                      {
+                        "children": [
+                          {
+                            "props": {
+                              "color": "#666666",
+                              "lineHeight": 1.3,
+                              "size": 9,
+                              "text": " · Professional programmer degree",
+                              "weight": 400,
+                            },
+                            "type": "text",
+                          },
+                        ],
+                        "props": {
+                          "color": "#1f7a8c",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "Matura",
+                          "weight": 600,
+                        },
+                        "type": "text",
+                      },
+                      {
+                        "props": {
+                          "flexShrink": 1,
+                          "height": 4,
                         },
                         "type": "block",
                       },
                     ],
-                    "props": {},
-                    "type": "block",
-                  },
-                  {
                     "props": {
-                      "flexShrink": 1,
-                      "height": 10,
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "flexWrap": "nowrap",
                     },
                     "type": "block",
                   },
                 ],
                 "props": {
-                  "flexBasis": 0,
-                  "flexGrow": 1,
+                  "flexDirection": "row",
                   "flexWrap": "nowrap",
+                  "height": undefined,
+                  "paddingLeft": 10,
+                  "paddingRight": 10,
+                  "wrap": false,
                 },
                 "type": "block",
               },
             ],
             "props": {
-              "flexDirection": "row",
-              "flexGrow": 1,
               "flexWrap": "nowrap",
-              "height": undefined,
-              "paddingLeft": 10,
-              "paddingRight": 10,
+              "wrap": false,
             },
             "type": "block",
           },
@@ -1444,7 +1323,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   "orientation": "column",
                   "size": 20,
                   "startColor": "#6ab9c8",
-                  "startSize": 15,
+                  "startSize": 4,
                 },
                 "type": "rail",
               },
@@ -1460,7 +1339,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "flexShrink": 1,
-                      "height": 10,
+                      "height": 4,
                     },
                     "type": "block",
                   },
@@ -1473,8 +1352,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                               {
                                 "props": {
                                   "color": "#666666",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": " · Budapest, HU",
                                 },
                                 "type": "text",
@@ -1482,8 +1361,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                             ],
                             "props": {
                               "color": "#333333",
-                              "lineHeight": 1.35,
-                              "size": 10.5,
+                              "lineHeight": 1.3,
+                              "size": 10,
                               "text": "SZIE – Ybl Miklós Faculty of Building",
                               "weight": 600,
                             },
@@ -1506,8 +1385,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                       {
                         "props": {
                           "color": "#666666",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
+                          "lineHeight": 1.3,
+                          "size": 10,
                           "text": "2007 – 2011",
                         },
                         "type": "text",
@@ -1520,91 +1399,34 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                     "type": "block",
                   },
                   {
-                    "props": {
-                      "height": 3,
-                    },
-                    "type": "block",
-                  },
-                  {
                     "children": [
                       {
                         "props": {
-                          "color": "#1f7a8c",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
-                          "text": "Bsc education",
-                          "weight": 600,
+                          "color": "#666666",
+                          "lineHeight": 1.3,
+                          "size": 9,
+                          "text": " · Architect engineer",
+                          "weight": 400,
                         },
                         "type": "text",
                       },
-                      {
-                        "children": [
-                          {
-                            "children": [
-                              {
-                                "props": {
-                                  "height": 2,
-                                },
-                                "type": "block",
-                              },
-                              {
-                                "props": {
-                                  "color": "#333333",
-                                  "height": 8,
-                                  "width": 8,
-                                },
-                                "type": "icon-arrow-right",
-                              },
-                            ],
-                            "props": {
-                              "alignItems": "center",
-                              "flexWrap": "nowrap",
-                              "justifyContent": "flex-start",
-                              "left": 0,
-                              "position": "absolute",
-                              "top": 0,
-                              "width": 16,
-                            },
-                            "type": "block",
-                          },
-                          {
-                            "children": [
-                              {
-                                "props": {
-                                  "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
-                                  "text": "Architect engineer",
-                                },
-                                "type": "text",
-                              },
-                            ],
-                            "props": {
-                              "flexBasis": 0,
-                              "flexGrow": 1,
-                              "flexWrap": "nowrap",
-                            },
-                            "type": "block",
-                          },
-                        ],
-                        "props": {
-                          "flexDirection": "row",
-                          "flexWrap": "nowrap",
-                          "paddingLeft": 16,
-                        },
-                        "type": "block",
-                      },
                     ],
-                    "props": {},
-                    "type": "block",
+                    "props": {
+                      "color": "#1f7a8c",
+                      "lineHeight": 1.3,
+                      "size": 10,
+                      "text": "Bsc education",
+                      "weight": 600,
+                    },
+                    "type": "text",
                   },
                   {
                     "children": [
                       {
                         "props": {
                           "color": "#333333",
-                          "lineHeight": 1.35,
-                          "size": 10.5,
+                          "lineHeight": 1.3,
+                          "size": 10,
                           "text": "Achievements",
                           "weight": 600,
                         },
@@ -1645,8 +1467,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                               {
                                 "props": {
                                   "color": "#333333",
-                                  "lineHeight": 1.35,
-                                  "size": 10.5,
+                                  "lineHeight": 1.3,
+                                  "size": 10,
                                   "text": "Additional skills earned: AutoCAD, ArchiCAD",
                                 },
                                 "type": "text",
@@ -1674,7 +1496,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "flexShrink": 1,
-                      "height": 10,
+                      "height": 4,
                     },
                     "type": "block",
                   },
@@ -1689,385 +1511,20 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             ],
             "props": {
               "flexDirection": "row",
-              "flexGrow": 0,
               "flexWrap": "nowrap",
               "height": undefined,
               "paddingLeft": 10,
               "paddingRight": 10,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "height": 20,
+              "wrap": false,
             },
             "type": "block",
           },
           {
             "children": [
               {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#6ab9c8",
-                      "height": 12,
-                      "width": 12,
-                    },
-                    "type": "icon-flower",
-                  },
-                ],
                 "props": {
-                  "position": "relative",
-                  "top": -3,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 6,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.2,
-                      "size": 14,
-                      "text": "Interests",
-                      "weight": 600,
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "position": "relative",
-                  "top": -1.54,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 8,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "backgroundColor": "#6ab9c8",
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "height": 1,
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "alignItems": "center",
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 4,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "height": 10,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "props": {
-                      "height": 2,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "height": 8,
-                      "width": 8,
-                    },
-                    "type": "icon-arrow-right",
-                  },
-                ],
-                "props": {
-                  "alignItems": "center",
-                  "flexWrap": "nowrap",
-                  "justifyContent": "flex-start",
-                  "left": 0,
-                  "position": "absolute",
-                  "top": 0,
-                  "width": 16,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
-                      "text": "Photography",
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "flexWrap": "nowrap",
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-              "paddingLeft": 16,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "props": {
-                      "height": 2,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "height": 8,
-                      "width": 8,
-                    },
-                    "type": "icon-arrow-right",
-                  },
-                ],
-                "props": {
-                  "alignItems": "center",
-                  "flexWrap": "nowrap",
-                  "justifyContent": "flex-start",
-                  "left": 0,
-                  "position": "absolute",
-                  "top": 0,
-                  "width": 16,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
-                      "text": "Arts (drawing, statuary, architecture)",
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "flexWrap": "nowrap",
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-              "paddingLeft": 16,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "props": {
-                      "height": 2,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "height": 8,
-                      "width": 8,
-                    },
-                    "type": "icon-arrow-right",
-                  },
-                ],
-                "props": {
-                  "alignItems": "center",
-                  "flexWrap": "nowrap",
-                  "justifyContent": "flex-start",
-                  "left": 0,
-                  "position": "absolute",
-                  "top": 0,
-                  "width": 16,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
-                      "text": "Music (even playing on guitar, harp, drums)",
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "flexWrap": "nowrap",
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-              "paddingLeft": 16,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "height": 20,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#6ab9c8",
-                      "height": 12,
-                      "width": 12,
-                    },
-                    "type": "icon-star",
-                  },
-                ],
-                "props": {
-                  "position": "relative",
-                  "top": -3,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 6,
-                },
-                "type": "block",
-              },
-              {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.2,
-                      "size": 14,
-                      "text": "Projects",
-                      "weight": 600,
-                    },
-                    "type": "text",
-                  },
-                ],
-                "props": {
-                  "position": "relative",
-                  "top": -1.54,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 8,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "backgroundColor": "#6ab9c8",
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "height": 1,
-                },
-                "type": "block",
-              },
-            ],
-            "props": {
-              "alignItems": "center",
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 4,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 10,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "props": {
-                      "height": 2,
-                    },
-                    "type": "block",
-                  },
-                  {
-                    "props": {
-                      "color": "#333333",
-                      "height": 8,
-                      "width": 8,
-                    },
-                    "type": "icon-arrow-right",
-                  },
-                ],
-                "props": {
-                  "alignItems": "center",
-                  "flexWrap": "nowrap",
-                  "justifyContent": "flex-start",
-                  "left": 0,
-                  "position": "absolute",
-                  "top": 0,
-                  "width": 16,
+                  "flexShrink": 1,
+                  "height": 12,
                 },
                 "type": "block",
               },
@@ -2076,55 +1533,173 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "children": [
                       {
-                        "children": [
-                          {
-                            "props": {
-                              "node": "magyartop.hu",
-                            },
-                            "type": "fragment",
-                          },
-                        ],
                         "props": {
-                          "color": "#1f7a8c",
-                          "src": "http://magyartop.hu/",
+                          "color": "#6ab9c8",
+                          "height": 12,
+                          "width": 12,
                         },
-                        "type": "link",
-                      },
-                      {
-                        "props": {
-                          "node": " (Own toplist for Hungarian websites)",
-                        },
-                        "type": "fragment",
+                        "type": "icon-star",
                       },
                     ],
                     "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
-                      "text": "",
+                      "position": "relative",
+                      "top": -3,
                     },
-                    "type": "text",
+                    "type": "block",
                   },
                   {
                     "props": {
-                      "flexShrink": 1,
-                      "height": 3,
+                      "width": 6,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.2,
+                          "size": 14,
+                          "text": "Projects",
+                          "weight": 600,
+                        },
+                        "type": "text",
+                      },
+                    ],
+                    "props": {
+                      "position": "relative",
+                      "top": -1.54,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "width": 8,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "backgroundColor": "#6ab9c8",
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "height": 1,
                     },
                     "type": "block",
                   },
                 ],
                 "props": {
-                  "flexBasis": 0,
-                  "flexGrow": 1,
+                  "alignItems": "center",
+                  "flexDirection": "row",
                   "flexWrap": "nowrap",
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 4,
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 3,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "height": 2,
+                        },
+                        "type": "block",
+                      },
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "height": 8,
+                          "width": 8,
+                        },
+                        "type": "icon-arrow-right",
+                      },
+                    ],
+                    "props": {
+                      "alignItems": "center",
+                      "flexWrap": "nowrap",
+                      "justifyContent": "flex-start",
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 0,
+                      "width": 16,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "props": {
+                                  "node": "magyartop.hu",
+                                },
+                                "type": "fragment",
+                              },
+                            ],
+                            "props": {
+                              "color": "#1f7a8c",
+                              "src": "http://magyartop.hu/",
+                            },
+                            "type": "link",
+                          },
+                          {
+                            "props": {
+                              "node": " (Own toplist for Hungarian websites)",
+                            },
+                            "type": "fragment",
+                          },
+                        ],
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "",
+                        },
+                        "type": "text",
+                      },
+                      {
+                        "props": {
+                          "flexShrink": 1,
+                          "height": 2,
+                        },
+                        "type": "block",
+                      },
+                    ],
+                    "props": {
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "flexWrap": "nowrap",
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
+                  "paddingLeft": 16,
                 },
                 "type": "block",
               },
             ],
             "props": {
-              "flexDirection": "row",
               "flexWrap": "nowrap",
-              "paddingLeft": 16,
+              "wrap": false,
             },
             "type": "block",
           },
@@ -2186,8 +1761,8 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                     ],
                     "props": {
                       "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
+                      "lineHeight": 1.3,
+                      "size": 10,
                       "text": "",
                     },
                     "type": "text",
@@ -2195,7 +1770,7 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "flexShrink": 1,
-                      "height": 3,
+                      "height": 2,
                     },
                     "type": "block",
                   },
@@ -2216,88 +1791,156 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
             "type": "block",
           },
           {
-            "props": {
-              "height": 20,
-            },
-            "type": "block",
-          },
-          {
             "children": [
               {
-                "children": [
-                  {
-                    "props": {
-                      "color": "#6ab9c8",
-                      "height": 12,
-                      "width": 12,
-                    },
-                    "type": "icon-info",
-                  },
-                ],
                 "props": {
-                  "position": "relative",
-                  "top": -3,
-                },
-                "type": "block",
-              },
-              {
-                "props": {
-                  "width": 6,
+                  "flexShrink": 1,
+                  "height": 12,
                 },
                 "type": "block",
               },
               {
                 "children": [
                   {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#6ab9c8",
+                          "height": 12,
+                          "width": 12,
+                        },
+                        "type": "icon-flower",
+                      },
+                    ],
                     "props": {
-                      "color": "#333333",
-                      "lineHeight": 1.2,
-                      "size": 14,
-                      "text": "Additional information",
-                      "weight": 600,
+                      "position": "relative",
+                      "top": -3,
                     },
-                    "type": "text",
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "width": 6,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.2,
+                          "size": 14,
+                          "text": "Interests",
+                          "weight": 600,
+                        },
+                        "type": "text",
+                      },
+                    ],
+                    "props": {
+                      "position": "relative",
+                      "top": -1.54,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "width": 8,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "backgroundColor": "#6ab9c8",
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "height": 1,
+                    },
+                    "type": "block",
                   },
                 ],
                 "props": {
-                  "position": "relative",
-                  "top": -1.54,
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
                 },
                 "type": "block",
               },
               {
                 "props": {
-                  "width": 8,
+                  "flexShrink": 1,
+                  "height": 4,
                 },
                 "type": "block",
               },
               {
                 "props": {
-                  "backgroundColor": "#6ab9c8",
-                  "flexBasis": 0,
-                  "flexGrow": 1,
-                  "height": 1,
+                  "flexShrink": 1,
+                  "height": 3,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "height": 2,
+                        },
+                        "type": "block",
+                      },
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "height": 8,
+                          "width": 8,
+                        },
+                        "type": "icon-arrow-right",
+                      },
+                    ],
+                    "props": {
+                      "alignItems": "center",
+                      "flexWrap": "nowrap",
+                      "justifyContent": "flex-start",
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 0,
+                      "width": 16,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "Photography",
+                        },
+                        "type": "text",
+                      },
+                    ],
+                    "props": {
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "flexWrap": "nowrap",
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
+                  "paddingLeft": 16,
                 },
                 "type": "block",
               },
             ],
             "props": {
-              "alignItems": "center",
-              "flexDirection": "row",
               "flexWrap": "nowrap",
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 4,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "height": 10,
+              "wrap": false,
             },
             "type": "block",
           },
@@ -2336,17 +1979,11 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
-                      "text": "Coming from an agile background, I have around 11 years’ experience working with",
+                      "lineHeight": 1.3,
+                      "size": 10,
+                      "text": "Arts (drawing, statuary, architecture)",
                     },
                     "type": "text",
-                  },
-                  {
-                    "props": {
-                      "height": 3,
-                    },
-                    "type": "block",
                   },
                 ],
                 "props": {
@@ -2399,8 +2036,225 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
                   {
                     "props": {
                       "color": "#333333",
-                      "lineHeight": 1.35,
-                      "size": 10.5,
+                      "lineHeight": 1.3,
+                      "size": 10,
+                      "text": "Music (even playing on guitar, harp, drums)",
+                    },
+                    "type": "text",
+                  },
+                ],
+                "props": {
+                  "flexBasis": 0,
+                  "flexGrow": 1,
+                  "flexWrap": "nowrap",
+                },
+                "type": "block",
+              },
+            ],
+            "props": {
+              "flexDirection": "row",
+              "flexWrap": "nowrap",
+              "paddingLeft": 16,
+            },
+            "type": "block",
+          },
+          {
+            "children": [
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 12,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#6ab9c8",
+                          "height": 12,
+                          "width": 12,
+                        },
+                        "type": "icon-info",
+                      },
+                    ],
+                    "props": {
+                      "position": "relative",
+                      "top": -3,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "width": 6,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.2,
+                          "size": 14,
+                          "text": "Additional information",
+                          "weight": 600,
+                        },
+                        "type": "text",
+                      },
+                    ],
+                    "props": {
+                      "position": "relative",
+                      "top": -1.54,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "width": 8,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "backgroundColor": "#6ab9c8",
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "height": 1,
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 4,
+                },
+                "type": "block",
+              },
+              {
+                "props": {
+                  "flexShrink": 1,
+                  "height": 3,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "height": 2,
+                        },
+                        "type": "block",
+                      },
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "height": 8,
+                          "width": 8,
+                        },
+                        "type": "icon-arrow-right",
+                      },
+                    ],
+                    "props": {
+                      "alignItems": "center",
+                      "flexWrap": "nowrap",
+                      "justifyContent": "flex-start",
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 0,
+                      "width": 16,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "children": [
+                      {
+                        "props": {
+                          "color": "#333333",
+                          "lineHeight": 1.3,
+                          "size": 10,
+                          "text": "Coming from an agile background, I have around 11 years’ experience working with",
+                        },
+                        "type": "text",
+                      },
+                      {
+                        "props": {
+                          "height": 3,
+                        },
+                        "type": "block",
+                      },
+                    ],
+                    "props": {
+                      "flexBasis": 0,
+                      "flexGrow": 1,
+                      "flexWrap": "nowrap",
+                    },
+                    "type": "block",
+                  },
+                ],
+                "props": {
+                  "flexDirection": "row",
+                  "flexWrap": "nowrap",
+                  "paddingLeft": 16,
+                },
+                "type": "block",
+              },
+            ],
+            "props": {
+              "flexWrap": "nowrap",
+              "wrap": false,
+            },
+            "type": "block",
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "props": {
+                      "height": 2,
+                    },
+                    "type": "block",
+                  },
+                  {
+                    "props": {
+                      "color": "#333333",
+                      "height": 8,
+                      "width": 8,
+                    },
+                    "type": "icon-arrow-right",
+                  },
+                ],
+                "props": {
+                  "alignItems": "center",
+                  "flexWrap": "nowrap",
+                  "justifyContent": "flex-start",
+                  "left": 0,
+                  "position": "absolute",
+                  "top": 0,
+                  "width": 16,
+                },
+                "type": "block",
+              },
+              {
+                "children": [
+                  {
+                    "props": {
+                      "color": "#333333",
+                      "lineHeight": 1.3,
+                      "size": 10,
                       "text": "Javascript. I have worked in TDD, BDD, Scrum and Kanban environments too",
                     },
                     "type": "text",
@@ -2429,43 +2283,10 @@ exports[`transformCv should transform cv with lightblue scheme 1`] = `
           },
           {
             "props": {
-              "flexGrow": 1,
+              "color": "#666666",
+              "size": 9,
             },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 6,
-            },
-            "type": "block",
-          },
-          {
-            "children": [
-              {
-                "props": {
-                  "color": "#666666",
-                  "lineHeight": 1.35,
-                  "size": 9.5,
-                  "text": "Page 2 of 2",
-                },
-                "type": "text",
-              },
-            ],
-            "props": {
-              "flexDirection": "row",
-              "flexWrap": "nowrap",
-              "justifyContent": "flex-end",
-              "paddingRight": 10,
-            },
-            "type": "block",
-          },
-          {
-            "props": {
-              "flexShrink": 1,
-              "height": 8,
-            },
-            "type": "block",
+            "type": "page-number",
           },
         ],
         "props": {

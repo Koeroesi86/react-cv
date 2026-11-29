@@ -4,12 +4,12 @@ import createSpacer from "./createSpacer";
 const createRailBlock = (railColor: string, children?: RevivableComponent[], isEnd?: boolean, height?: number, isStart?: boolean): RevivableComponent => ({
   type: "block",
   props: {
+    wrap: false,
     flexDirection: "row",
     flexWrap: "nowrap",
     paddingLeft: 10,
     paddingRight: 10,
     height,
-    flexGrow: isEnd ? 0 : 1,
   },
   children: [
     {
@@ -20,7 +20,7 @@ const createRailBlock = (railColor: string, children?: RevivableComponent[], isE
         // the first block of a section has no line above its dot, keep the height so the dot stays level with the title
         startColor: isStart ? "transparent" : railColor,
         orientation: "column",
-        startSize: 15,
+        startSize: 4,
         iconSize: 10,
         endSize: isEnd ? 0 : "grow"
       },
@@ -30,9 +30,9 @@ const createRailBlock = (railColor: string, children?: RevivableComponent[], isE
       type: "block",
       props: { flexGrow: 1, flexBasis: 0, flexWrap: "nowrap" },
       children: [
-        createSpacer(10),
+        createSpacer(4),
         ...(children || []),
-        createSpacer(10),
+        createSpacer(4),
       ]
     },
   ],

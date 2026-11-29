@@ -5,27 +5,44 @@ const { env } = require("./env");
 module.exports = {
   "name": "Krisztián Kőrösi",
   "nick": "Krisz",
-  "role": "Lead Full-Stack Software Engineer",
+  "role": "Senior Full-Stack Engineer · TypeScript, React, Node.js · Payments & FinTech",
   "links": {
     "github": "https://github.com/Koeroesi86",
+    "linkedin": "https://www.linkedin.com/in/krisztiankorosi",
     "website": "https://chris.koro.si",
     "phone": env.PII_PHONE,
     "email": env.PII_EMAIL,
   },
   "location": env.PII_LOCATION,
-  "desire": "Lead / Senior Full-Stack Engineer with 17+ years of experience architecting, scaling, and delivering high-availability systems across FinTech, E-commerce, and Payment Processing. Expert in modern React/Next.js and Node.js/NestJS architectures, cloud infrastructure, and AI workflow integration. Proven track record of guiding cross-functional teams, driving clean code standards (TDD/BDD), and translating complex business requirements into high-performance software.",
+  "notes": [
+    "Available immediately",
+    "Remote or hybrid (2+ days from home)",
+    "EU (Hungarian) citizen",
+    "Hungarian (native), English (fluent, 5 years in the UK)",
+  ],
+  "desire": "Full-stack engineer with 17 years' experience, focused on TypeScript, React/Next.js and NestJS. Built a greenfield payment service at Fizetésipont, helped scale the Fizz.hu marketplace from ~200 to 4M+ users, and delivered finance software in London for Jefferies, Caplin and Deko. Experienced in leading and mentoring engineering teams.",
   "skills": [
     {
-      "title": "Core Technologies (main focus)",
+      "title": "Core",
       "list": [
-        "ReactJS",
-        "NextJS",
+        "React",
+        "Next.js",
         "TypeScript",
         "Node.js/NestJS",
         "JavaScript (ES6+)",
         "RESTful APIs",
         "GraphQL",
-        "State Management (Redux, Context)",
+        "State Management (Redux, Context)"
+      ]
+    },
+    {
+      "title": "Payments & Security",
+      "list": [
+        "Payment systems",
+        "OWASP Top 10",
+        "AWS Cryptography",
+        "MQTT",
+        "OAuth/Authentication"
       ]
     },
     {
@@ -33,20 +50,40 @@ module.exports = {
       "list": [
         "PostgreSQL (Prisma ORM)",
         "MongoDB",
-        "OAuth/Authentication",
-        "WebSockets",
-        "Docker",
-        "AWS Services (EC2, S3, RDS, IAM, Lambda)",
+        "WebSockets"
       ]
     },
     {
-      "title": "Tools & Methodologies",
+      "title": "Cloud & DevOps",
       "list": [
-        "CI/CD (Github Actions, Jenkins)",
-        "Testing (TDD, BDD)",
+        "AWS (EC2, S3, RDS, IAM, Lambda)",
+        "Docker",
+        "CI/CD (GitHub Actions, Jenkins)",
+        "Git"
+      ]
+    },
+    {
+      "title": "Testing",
+      "list": [
+        "TDD",
+        "BDD",
+        "Jest",
+        "Vitest",
+        "React Testing Library",
+        "Playwright",
+        "Cypress",
+        "Cucumber",
+        "Supertest",
+        "k6",
+      ]
+    },
+    {
+      "title": "Tools",
+      "list": [
+        "AI-assisted development (Claude AI)",
+        "Storybook",
         "SCSS/CSS Modules",
-        "Git",
-        "AngularJS/Angular 2+",
+        "Angular"
       ]
     }
   ],
@@ -57,28 +94,21 @@ module.exports = {
       "to": "2026 Oct.",
       "role": "Senior Backend Developer & Architect",
       "details": {
-        // "link": "https://fizetesipont.hu",
         "company": "Fizetésipont",
-        "description": "is a payment service provider company",
+        "description": "Payment service provider"
       },
       "responsibilities": [
         {
-          "text": "Architecting a greenfield payment processing service and core RESTful APIs.",
+          "text": "Established security compliance with HSM and AWS Cryptography, integrated MQTT messaging and built backoffice management tools."
         },
         {
-          "text": "Establishing security compliance (HSM, AWS Cryptography, MQTT) and building backoffice management tools.",
-        },
-        {
-          "text": "Integrating advanced AI workflows (Claude AI) to optimize engineering development speed and system reliability.",
-        },
-        {
-          "text": "Stack: NestJS, React, NextJS, Docker, PostgreSQL, GitHub Actions, AWS, MQTT, HSM",
+          "text": "Stack: NestJS, React, Next.js, Docker, PostgreSQL, GitHub Actions, AWS, MQTT, HSM"
         }
       ],
       "achievements": [
-        "Architected and deployed a highly secure greenfield payment engine with integrated transaction management and automated compliance controls.",
-        "Introduced AI-assisted development workflows to accelerate feature delivery and test coverage."
-      ],
+        "Architected and deployed a greenfield payment engine and its core RESTful APIs, with integrated transaction management and automated compliance controls.",
+        "Introduced AI-assisted development workflows (Claude AI) to accelerate feature delivery and test coverage."
+      ]
     },
     {
       "title": "Spreadmonitor (Budapest, HU)",
@@ -86,16 +116,15 @@ module.exports = {
       "to": "2025 Nov.",
       "role": "Full Stack Software Developer",
       "details": {
-        // "link": "https://spreadmonitor.com",
         "company": "Spreadmonitor",
-        "description": "is an IT outsourcing company for energy providers",
+        "description": "IT outsourcing for energy providers"
       },
       "responsibilities": [
         {
-          "text": "Refactored key platform components to strictly typed architectures to increase system stability and developer throughput.",
+          "text": "Refactored key platform components to increase system stability and developer throughput."
         },
         {
-          "text": "Projects done: ",
+          "text": "Project: ",
           "links": [
             {
               "text": "Apocam",
@@ -104,12 +133,12 @@ module.exports = {
           ]
         },
         {
-          "text": "Stack: Angular, NestJS, Routing Controller, Docker, PostgreSQL, GitHub Actions",
+          "text": "Stack: Angular, NestJS, Routing Controller, Docker, PostgreSQL, GitHub Actions"
         }
       ],
       "achievements": [
         "Migrated core services to a strictly typed architecture, decreasing manual QA."
-      ],
+      ]
     },
     {
       "title": "Fizz.hu (Budapest, HU)",
@@ -117,25 +146,21 @@ module.exports = {
       "to": "2024 Aug.",
       "role": "Lead / Full Stack Software Developer",
       "details": {
-        // "link": "https://fizz.hu",
         "company": "Fizz",
-        "description": "is an ecommerce marketplace",
+        "description": "E-commerce marketplace"
       },
       "responsibilities": [
         {
-          "text": "Mentored and led engineering team through full lifecycle development to bring the e-commerce marketplace live.",
+          "text": "Led and mentored the engineering team through the full lifecycle to bring the marketplace live."
         },
-        // {
-        //   "text": "Projects done: fizz.hu",
-        // },
         {
-          "text": "Stack: React, NestJS, Next.js, Docker, PostgreSQL, MongoDB, GitHub Actions",
+          "text": "Stack: React, NestJS, Next.js, Docker, PostgreSQL, MongoDB, GitHub Actions"
         }
       ],
       "achievements": [
-        "Scaled application architecture to support massive growth from ~200 users to over 4,000,000 users.",
+        "Scaled the application architecture to support growth from ~200 to over 4,000,000 users.",
         "Established architectural patterns in Next.js and NestJS that improved release reliability and reduced production incidents."
-      ],
+      ]
     },
     {
       "title": "Shares S.A.S (Remote)",
@@ -143,21 +168,20 @@ module.exports = {
       "to": "2023 Jun.",
       "role": "Full Stack Software Engineer",
       "details": {
-        // "link": "https://shares.io",
         "company": "Shares",
-        "description": "is an investment app company",
+        "description": "Investment app"
       },
       "responsibilities": [
         {
-          "text": "Engineered and optimized core backoffice web applications powering critical internal operations.",
+          "text": "Engineered and optimized applications powering critical internal operations."
         },
         {
-          "text": "Stack: React, Node.js, Docker, PostgreSQL, GitHub Actions",
+          "text": "Stack: React, Node.js, Docker, PostgreSQL, GitHub Actions"
         }
       ],
       "achievements": [
-        "Re-engineered the web application using React and Node.js, significantly reducing load times via optimized data fetching and component-driven architecture.",
-      ],
+        "Re-engineered the backoffice web application in React and Node.js, significantly reducing load times through optimized data fetching."
+      ]
     },
     {
       "title": "EPAM (Budapest, HU)",
@@ -165,21 +189,20 @@ module.exports = {
       "to": "2022 Jan.",
       "role": "Senior Software Engineer",
       "details": {
-        // "link": "https://www.epam.com",
         "company": "EPAM",
-        "description": "is an IT outsourcing company",
+        "description": "IT outsourcing company"
       },
       "responsibilities": [
         {
-          "text": "Mentored engineers and assisted leadership in organizing sprint objectives and release schedules.",
+          "text": "Mentored engineers and helped leadership organize sprint objectives and release schedules."
         },
         {
-          "text": "Stack: React, SCSS, Docker, Jenkins",
+          "text": "Stack: React, SCSS, Docker, Jenkins"
         }
       ],
       "achievements": [
         "Streamlined client deployment processes by introducing automated CI/CD release controls."
-      ],
+      ]
     },
     {
       "title": "Deko (London, UK)",
@@ -187,48 +210,40 @@ module.exports = {
       "to": "2021 May",
       "role": "Senior / Lead Developer",
       "details": {
-        // "link": "https://www.dekopay.com/",
         "company": "Deko",
-        "description": "is a point of sales finance company"
+        "description": "Point-of-sale finance"
       },
       "responsibilities": [
         {
-          "text": "Architected multi-lender provider integration platform for retail partners."
-        },
-        {
-          "text": "Mentored engineering team and aligned technical deliverables."
+          "text": "Mentored the engineering team and aligned technical deliverables."
         },
         {
           "text": "Stack: React, Node.js, Docker, PostgreSQL, AWS, Jenkins, Datadog"
         }
       ],
       "achievements": [
-        "Designed complex multi-lender platform using modular ReactJS architecture, enabling independent deployments across diverse financial integration providers."
+        "Designed a modular React multi-lender platform for retail partners, enabling independent deployments across finance providers."
       ]
     },
     {
       "title": "Jefferies International (London, UK)",
       "from": "2019 May",
       "to": "2019 Oct.",
-      "role": "Consultant, Lead Developer",
+      "role": "Consultant, Lead Developer (Contract)",
       "details": {
-        // "link": "https://www.jefferies.com",
         "company": "Jefferies",
-        "description": "is an investment bank."
+        "description": "Investment bank"
       },
       "responsibilities": [
         {
-          "text": "Led technical strategy and delivery for financial trading platforms."
-        },
-        {
-          "text": "Guiding and mentoring developers."
+          "text": "Led technical strategy and delivery, and mentored developers."
         },
         {
           "text": "Stack: React, React Hooks, OpenFin, CI/CD, TeamCity"
         }
       ],
       "achievements": [
-        "Prototyped and delivered new high-frequency trading platform interfaces using ReactJS and OpenFin, greatly enhancing workflow UX for financial traders."
+        "Prototyped and delivered new trading platform interfaces with React and OpenFin, improving workflows for financial traders."
       ]
     },
     {
@@ -237,29 +252,19 @@ module.exports = {
       "to": "2019 Apr.",
       "role": "Full Stack Developer",
       "details": {
-        // "link": "https://www.photobox.co.uk/",
         "company": "Photobox",
-        "description": "is a digital platform to shop and create personalised print products."
+        "description": "Personalised print products"
       },
       "responsibilities": [
         {
-          "text": "Developed customer-facing customized product editor."
+          "text": "Developed the customer-facing product editor."
         },
         {
           "text": "Stack: React, Redux, Node.js, GraphQL, AWS S3, SQS, SNS, Auth0, Serverless"
-        },
-        {
-          "text": "Projects done: ",
-          "links": [
-            {
-              "text": "Editor",
-              "url": "https://www.photobox.co.uk/range/editor"
-            }
-          ]
         }
       ],
       "achievements": [
-        "Architected serverless asynchronous workflows leveraging AWS S3, SQS, and SNS for background photobook processing and automated notifications."
+        "Architected serverless asynchronous workflows on AWS S3, SQS and SNS for photobook processing and notifications."
       ]
     },
     {
@@ -268,38 +273,36 @@ module.exports = {
       "to": "2018 Jul.",
       "role": "Software Engineer",
       "details": {
-        // "link": "https://www.caplin.com",
         "company": "Caplin Systems",
-        "description": "is a financial software development company. Most of their focus is on implementing online exchange applications for their customers"
+        "description": "Financial trading software"
       },
       "responsibilities": [
         {
-          "text": "Engineered high-performance web UI components for financial exchanges."
-        },
-        {
           "text": "Stack: React, Electron, JavaScript (ES6+), SCSS, Java, Kotlin"
-        },
-        {
-          "text": "Projects done: ",
-          "links": [
-            {
-              "text": "FX Sales",
-              "url": "https://www.caplin.com/#SolutionsMenu"
-            },
-            {
-              "text": "FX Professional",
-              "url": "https://www.caplin.com/#SolutionsMenu"
-            },
-            {
-              "text": "FX Mobile",
-              "url": "https://www.caplin.com/#SolutionsMenu"
-            }
-          ]
         }
       ],
       "achievements": [
-        "Modernized legacy financial client applications by successfully migrating core platforms to modular ReactJS desktop and web apps."
+        "Migrated legacy financial client applications to modular React desktop and web apps with high-performance UI components."
       ]
+    },
+    {
+      "title": "Mobile 5 Media (London, UK)",
+      "from": "2017 Mar.",
+      "to": "2017 Jun.",
+      "role": "Senior Full-Stack Developer",
+      "details": {
+        "company": "Mobile 5",
+        "description": "Software agency"
+      },
+      "responsibilities": [
+        {
+          "text": "Developed the frontend and backend of client sites, with some DevOps."
+        },
+        {
+          "text": "Stack: React, Redux, PHP, Symfony, MySQL, AWS API Gateway, Jenkins"
+        }
+      ],
+      "achievements": []
     },
     {
       "title": "MullenLowe Group (London, UK)",
@@ -307,57 +310,49 @@ module.exports = {
       "to": "2017 Mar.",
       "role": "Senior Full-Stack Developer",
       "details": {
-        // "link": "https://www.mullenlowegroup.com",
         "company": "MLG",
-        "description": "is the bound between many MullenLowe agencies around the world. They are maintaining (mainly) all the other agencies daily and operational needs."
+        "description": "Advertising agency network"
       },
       "responsibilities": [
         {
-          "text": "Led development of internal tools, web apps, and cloud migrations."
-        },
-        {
           "text": "Stack: Node.js, TypeScript, Angular, PHP, Symfony, AWS, Docker, HAProxy, Nginx"
-        },
-        {
-          "text": "Projects done: ",
-          "links": [
-            {
-              "text": "Ink (Wordpress, ElasticSearch)",
-              "url": "https://ink.mullenlowegroup.com"
-            },
-            {
-              "text": "Holiday tracker (Angular1, Symfony2)",
-              "url": "https://www.mullenlowegroup.com"
-            },
-            {
-              "text": "Kudos (Angular2, Symfony3)",
-              "url": "https://kudos.mullenlowegroup.com"
-            }
-          ]
         }
       ],
       "achievements": [
-        "Led successful creation and AWS cloud migration of multiple agency-wide platforms."
+        "Led the creation and AWS cloud migration of multiple agency-wide platforms and internal tools."
       ]
+    }
+  ],
+  "earlierExperiences": [
+    {
+      "title": "Apex IT Services",
+      "role": "Senior PHP Developer",
+      "from": "2015 Aug.",
+      "to": "2016 Jun."
     },
     {
-      "title": "Earlier experience",
+      "title": "Hewlett-Packard",
+      "role": "Web Developer",
+      "from": "2014 Nov.",
+      "to": "2015 Jun."
+    },
+    {
+      "title": "Systemax Business Services",
+      "role": "Web Designer and Developer",
+      "from": "2013 Dec.",
+      "to": "2014 Nov."
+    },
+    {
+      "title": "Pentatrade",
+      "role": "Software Developer",
+      "from": "2012 Feb.",
+      "to": "2013 Oct."
+    },
+    {
+      "title": "Codra",
+      "role": "Web Designer and Developer",
       "from": "2009 Aug.",
-      "to": "2016 Jun.",
-      "details": {
-        "link": "https://www.linkedin.com/in/krisztiankorosi/",
-        "company": "LinkedIn",
-        "description": " contains all prior experiences, including: Apex IT Services, Hewlett-Packard, Systemax Business Services, Pentatrade, Codra"
-      },
-      "responsibilities": [
-        {
-          "text": "Full-stack web engineering, DevOps, and developer mentoring across various digital platforms."
-        },
-        {
-          "text": "Stack: JavaScript, PHP, MySQL, SCSS, HTML5"
-        }
-      ],
-      "achievements": []
+      "to": "2011 Dec."
     }
   ],
   "studies": [
@@ -380,50 +375,22 @@ module.exports = {
         {
           "title": "BSc Education",
           "points": ["Architect Engineer"]
-        },
-        {
-          "title": "Achievements",
-          "points": ["Additional technical skills: AutoCAD, ArchiCAD"]
         }
       ]
     }
   ],
-  "interests": [
-    "Photography",
-    "Arts (drawing, sculpture, architecture)",
-    "Music (guitar, harp, drums)"
-  ],
+  "interests": [],
   "favorites": [
     {
-      "url": "https://seneca-control.com/en/",
-      "name": "seneca-control.com",
-      "description": "(controlling software)"
+      "url": "https://koeroesi86.github.io/tunelle/",
+      "name": "Tunelle",
+      "description": "(my open-source lossless audio player, built with Electron, React and TypeScript)"
     },
     {
-      "url": "http://chris.koro.si/",
-      "name": "chris.koro.si",
-      "description": "(Personal website)"
-    },
-    {
-      "url": "https://www.caplin.com/solutions/post-trade",
-      "name": "FXCorporate",
-      "description": "(ReactJS FX settlement app with WebSockets)"
-    },
-    {
-      "url": "https://xcams-models.com/",
-      "name": "xcams-models.com",
-      "description": "(Symfony site with 100,000+ active users)"
-    },
-    {
-      "url": "https://kudos.mullenlowegroup.com/",
-      "name": "Kudos",
-      "description": "(Symfony site to upload award events and results)"
+      "url": "https://github.com/Koeroesi86/react-cv",
+      "name": "react-cv",
+      "description": "(this CV, generated as a PDF from code)"
     }
   ],
-  "information": [
-    "Over 17 years of experience building scalable, mission-critical systems across payment processing, e-commerce, and financial services using modern JavaScript stacks (React/NextJS + Node/NestJS).",
-    "A seasoned mentor and lead developer who excels at transforming raw requirements into robust technical designs. Experienced in leading cross-functional teams and streamlining complex release processes.",
-    "Expertise in adopting best practices (TDD, BDD) within Agile environments to enhance system resilience and maintainability throughout the application lifecycle.",
-    "Excellent communication and stakeholder management skills; acted as key technical liaison in Hungary for ACD Systems, CyberLink, Pinnacle, and AVID."
-  ]
+  "information": []
 };

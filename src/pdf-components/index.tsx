@@ -21,6 +21,7 @@ export { default as IconMail } from "./icon-mail";
 export { default as IconMapPin } from "./icon-map-pin";
 export { default as IconPhone } from "./icon-phone";
 export { default as Rail } from "./rail";
+export { default as PageNumber } from "./page-number";
 
 
 export type { IconProps } from "./types";
@@ -29,5 +30,6 @@ export type { DocumentComponentProps } from "./document";
 export type { FragmentComponentProps } from "./fragment";
 export type { LinkComponentProps } from "./link";
 export type { PageComponentProps, PageSizes } from "./page";
+export type { PageNumberComponentProps } from "./page-number";
 export type { RailComponentProps } from "./rail";
 export type { TextComponentProps } from "./text";

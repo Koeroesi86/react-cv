@@ -6,7 +6,8 @@ import {
   PageComponentProps,
   TextComponentProps,
   IconProps,
-  RailComponentProps
+  RailComponentProps,
+  PageNumberComponentProps
 } from "@pdf-components";
 import { RevivableComponentType } from "@koeroesi86/react-reviver";
 
@@ -33,6 +34,7 @@ export type RevivableComponent =
   | RevivableComponentType<"document", DocumentComponentProps, RevivableComponent>
   | RevivableComponentType<"fragment", FragmentComponentProps, RevivableComponent>
   | RevivableComponentType<"page", PageComponentProps, RevivableComponent>
+  | RevivableComponentType<"page-number", PageNumberComponentProps, RevivableComponent>
   | RevivableComponentType<"text", TextComponentProps, RevivableComponent>
   | RevivableComponentType<"link", LinkComponentProps, RevivableComponent>
   | RevivableComponentType<"rail", RailComponentProps, RevivableComponent>
@@ -69,6 +71,8 @@ export interface CVExperience {
   achievements: string[];
 }
 
+export type CVEarlierExperience = Pick<CVExperience, "title" | "role" | "from" | "to">;
+
 export interface CVStudyDetails {
   title: string;
   points: string[];
@@ -94,6 +98,7 @@ export interface CVLinks {
   website?: string;
   phone?: string;
   email?: string;
+  linkedin?: string;
 }
 
 export interface CV {
@@ -101,10 +106,14 @@ export interface CV {
   nick: string;
   role: string;
   location?: string;
+  /** Short facts under the contact details, e.g. availability, work rights and spoken languages. */
+  notes?: string[];
   links: CVLinks;
   desire: string;
   skills: CVSkill[];
   experiences: CVExperience[];
+  /** Older roles, listed on one line each. */
+  earlierExperiences?: CVEarlierExperience[];
   studies: CVStudy[];
   interests: CVInterest[];
   favorites: CVFavorite[];

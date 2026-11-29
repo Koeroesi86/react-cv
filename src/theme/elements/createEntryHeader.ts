@@ -1,18 +1,19 @@
 import { RevivableComponent } from "@app-types";
 import { Colours } from "../types";
-import { body } from "../typography";
+import { body, small } from "../typography";
 
 const titlePattern = /^(.*?)\s*\((.*)\)\s*$/;
 
 /**
  * Header of an experience or education entry: the name with its city, the dates on the right
- * and an optional role or degree line below in the accent colour.
+ * and an optional role or degree line below in the accent colour, followed by a muted note.
  */
 const createEntryHeader = (
   title: string,
   dates: string,
   colours: Colours,
   subtitle?: string,
+  note?: string,
 ): RevivableComponent[] => {
   const [, name = title, city] = title.match(titlePattern) ?? [];
 
@@ -39,7 +40,13 @@ const createEntryHeader = (
       ],
     },
     ...(subtitle ? [
-      { type: "text", props: { text: subtitle, color: colours.link, weight: 600, ...body } },
+      {
+        type: "text",
+        props: { text: subtitle, color: colours.link, weight: 600, ...body },
+        children: note
+          ? [{ type: "text", props: { text: ` ·\u00a0${note}`, color: colours.muted, weight: 400, ...small } }]
+          : [],
+      },
     ] satisfies RevivableComponent[] : []),
   ];
 };

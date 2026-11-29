@@ -3,7 +3,7 @@ import { Colours } from "../types";
 import { body } from "../typography";
 import createSpacer from "../elements/createSpacer";
 
-const stripProtocol = (url: string) => url.replace(/^https?:\/\//, "");
+const stripProtocol = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "");
 
 const createContent = (colours: Colours, label: string, icon: IconAlias, textColor: string): RevivableComponent => ({
   type: "block",
@@ -45,7 +45,7 @@ const createContactRow = (contacts: RevivableComponent[], colours: Colours): Rev
 const isDefined = (contact: RevivableComponent | undefined): contact is RevivableComponent => Boolean(contact);
 
 const createHeader = (cv: CV, colours: Colours): RevivableComponent[] => {
-  const { github, website, email, phone } = cv.links;
+  const { github, linkedin, website, email, phone } = cv.links;
   const personal = [
     cv.location ? createContact(colours, cv.location, "icon-map-pin") : undefined,
     email ? createContact(colours, email, "icon-mail", `mailto:${email}`) : undefined,
@@ -53,6 +53,7 @@ const createHeader = (cv: CV, colours: Colours): RevivableComponent[] => {
   ].filter(isDefined);
   const online = [
     github ? createContact(colours, stripProtocol(github), "icon-github", github) : undefined,
+    linkedin ? createContact(colours, stripProtocol(linkedin), "icon-bag", linkedin) : undefined,
     website ? createContact(colours, stripProtocol(website), "icon-folder", website) : undefined,
   ].filter(isDefined);
 
@@ -61,8 +62,7 @@ const createHeader = (cv: CV, colours: Colours): RevivableComponent[] => {
       type: "block",
       props: {},
       children: [
-        createSpacer(20),
-        { type: "text", props: { color: colours.text, text: cv.name, size: 26, weight: 600, lineHeight: 1.2 } },
+                { type: "text", props: { color: colours.text, text: cv.name, size: 26, weight: 600, lineHeight: 1.2 } },
         createSpacer(3),
         { type: "text", props: { color: colours.muted, text: cv.role, size: 13, lineHeight: 1.35 } },
         createSpacer(6),
@@ -72,6 +72,10 @@ const createHeader = (cv: CV, colours: Colours): RevivableComponent[] => {
             ...(index > 0 ? [createSpacer(2)] : []),
             createContactRow(contacts, colours),
           ]),
+        ...(cv.notes?.length ? [
+          createSpacer(2),
+          { type: "text", props: { text: cv.notes.join("\u00a0· "), color: colours.muted, ...body } },
+        ] satisfies RevivableComponent[] : []),
       ],
     },
   ];
