@@ -5,7 +5,7 @@ const { env } = require("./env");
 module.exports = {
   "name": "Krisztián Kőrösi",
   "nick": "Krisz",
-  "role": "Senior Full-Stack Engineer · TypeScript, React, Node.js · Payments & FinTech",
+  "role": "Senior Full-Stack Engineer · TypeScript, React, Node.js · AI Integration · FinTech",
   "links": {
     "github": "https://github.com/Koeroesi86",
     "linkedin": "https://www.linkedin.com/in/krisztiankorosi",
@@ -80,7 +80,7 @@ module.exports = {
     {
       "title": "Tools",
       "list": [
-        "AI-assisted development (Claude AI)",
+        "AI workflows (Claude AI)",
         "Storybook",
         "SCSS/CSS Modules",
         "Angular"
@@ -107,7 +107,7 @@ module.exports = {
       ],
       "achievements": [
         "Architected and deployed a greenfield payment engine and its core RESTful APIs, with integrated transaction management and automated compliance controls.",
-        "Introduced AI-assisted development workflows (Claude AI) to accelerate feature delivery and test coverage."
+        "Integrated AI (Claude) end to end into project management and development, speeding up delivery and testing."
       ]
     },
     {
@@ -121,7 +121,7 @@ module.exports = {
       },
       "responsibilities": [
         {
-          "text": "Refactored key platform components to increase system stability and developer throughput."
+          "text": "Refactored platform components for stability; integrated data science predictions."
         },
         {
           "text": "Project: ",
@@ -151,7 +151,7 @@ module.exports = {
       },
       "responsibilities": [
         {
-          "text": "Led and mentored the engineering team through the full lifecycle to bring the marketplace live."
+          "text": "Led the team to bring the marketplace live and began introducing AI into workflows."
         },
         {
           "text": "Stack: React, NestJS, Next.js, Docker, PostgreSQL, MongoDB, GitHub Actions"
@@ -257,7 +257,7 @@ module.exports = {
       },
       "responsibilities": [
         {
-          "text": "Developed the customer-facing product editor."
+          "text": "Built the product editor; integrated ML analytics and predictions across frontend and backend."
         },
         {
           "text": "Stack: React, Redux, Node.js, GraphQL, AWS S3, SQS, SNS, Auth0, Serverless"
@@ -384,7 +384,7 @@ module.exports = {
     {
       "url": "https://koeroesi86.github.io/tunelle/",
       "name": "Tunelle",
-      "description": "(my open-source lossless audio player, built with Electron, React and TypeScript)"
+      "description": "(my open-source audio player, built end to end with Claude AI)"
     },
     {
       "url": "https://github.com/Koeroesi86/react-cv",
